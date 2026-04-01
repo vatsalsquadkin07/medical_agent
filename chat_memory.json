@@ -1,0 +1,622 @@
+{
+  "+91 4455644556": {
+    "conversation": [
+      {
+        "role": "user",
+        "content": "hey there i want to book an appointment!"
+      },
+      {
+        "role": "assistant",
+        "content": "Please select a doctor first, then I will show available dates and slots."
+      },
+      {
+        "role": "user",
+        "content": "doc_3"
+      },
+      {
+        "role": "assistant",
+        "content": "This doctor is not available at this time. Let me show you available dates.\nPlease select one of these available dates for Dr. Lee:\n- Thursday, 02 Apr 2026\n- Friday, 03 Apr 2026\n- Saturday, 04 Apr 2026\n- Monday, 06 Apr 2026\n- Tuesday, 07 Apr 2026\n- Wednesday, 08 Apr 2026\n\nWhat time would you like to book your appointment?"
+      }
+    ],
+    "user_data": {
+      "phone": "+91 4455644556"
+    },
+    "created_at": "2026-04-01T19:30:32.635108",
+    "last_interaction": "2026-04-01T19:30:34.822551",
+    "context": {
+      "booking_in_progress": true,
+      "last_doctor_id": "doc_3",
+      "last_doctor_name": "Dr. Lee"
+    }
+  },
+  "+91 8808899099": {
+    "conversation": [
+      {
+        "role": "user",
+        "content": "hey there are you availble?"
+      },
+      {
+        "role": "assistant",
+        "content": "Yes, I'm here! The clinic is currently open from 08:00 AM to 08:00 PM. How can I assist you today?"
+      },
+      {
+        "role": "user",
+        "content": "i want to book an appointment!"
+      },
+      {
+        "role": "assistant",
+        "content": "Please select a doctor first, then I will show available dates and slots."
+      },
+      {
+        "role": "user",
+        "content": "doc_1"
+      },
+      {
+        "role": "assistant",
+        "content": "Available slots for Dr. Smith on Wednesday, 01 Apr 2026:\n- **08:00 PM**\n\nWhat time would you like to book your appointment?"
+      },
+      {
+        "role": "user",
+        "content": "08:00 PM"
+      },
+      {
+        "role": "assistant",
+        "content": "Available slots for Dr. Smith on Wednesday, 01 Apr 2026:\n- **08:00 PM**\n\nWhat time would you like to book your appointment?"
+      },
+      {
+        "role": "user",
+        "content": "08:00 PM"
+      },
+      {
+        "role": "assistant",
+        "content": "Your appointment with Dr. Smith is confirmed for Wednesday, April 1, 2026, at 08:00 PM! \ud83c\udf89\n\nIf you need any further assistance, feel free to ask!"
+      },
+      {
+        "role": "user",
+        "content": "i want to cancel"
+      },
+      {
+        "role": "assistant",
+        "content": "Could you please provide me with your phone number so I can find your appointment and proceed with the cancellation?"
+      },
+      {
+        "role": "user",
+        "content": "dont cancel"
+      },
+      {
+        "role": "assistant",
+        "content": "No problem! I won't cancel your appointment. If you need help with anything else, just let me know!"
+      },
+      {
+        "role": "user",
+        "content": "i want to book an appointment!"
+      },
+      {
+        "role": "assistant",
+        "content": "Could you please select a doctor first? Then I'll show you the available dates and slots."
+      },
+      {
+        "role": "user",
+        "content": "please share doctors"
+      },
+      {
+        "role": "assistant",
+        "content": "Here are the available doctors:\n\n1. **Dr. Smith** (General Practice)\n2. **Dr. Johnson** (Cardiology)\n3. **Dr. Lee** (Pediatrics)\n\nWhich doctor would you like to book an appointment with?"
+      },
+      {
+        "role": "user",
+        "content": "Dr. Lee"
+      },
+      {
+        "role": "assistant",
+        "content": "This doctor is not available at this time. Let me show you available dates.\nPlease select one of these available dates for Dr. Lee:\n- Thursday, 02 Apr 2026\n- Friday, 03 Apr 2026\n- Saturday, 04 Apr 2026\n- Monday, 06 Apr 2026\n- Tuesday, 07 Apr 2026\n- Wednesday, 08 Apr 2026\n\nWhich date would you like to book your appointment?"
+      },
+      {
+        "role": "user",
+        "content": "Thursday, 02 Apr 2026"
+      },
+      {
+        "role": "assistant",
+        "content": "Available slots for Dr. Lee on Thursday, 02 Apr 2026:\n- **09:00 AM**\n- **09:30 AM**\n- **10:00 AM**\n\nWhat time would you like to book your appointment?"
+      },
+      {
+        "role": "user",
+        "content": "09:00 AM"
+      },
+      {
+        "role": "assistant",
+        "content": "Could you please provide your phone number to confirm the appointment with Dr. Lee on Thursday, April 2, 2026, at 09:00 AM?"
+      },
+      {
+        "role": "user",
+        "content": "+91 8808899099"
+      },
+      {
+        "role": "assistant",
+        "content": "Your appointment with Dr. Lee is confirmed for Thursday, April 2, 2026, at 09:00 AM! \ud83c\udf89\n\nIf you need anything else, feel free to ask!"
+      },
+      {
+        "role": "user",
+        "content": "i want to book an appointment"
+      },
+      {
+        "role": "assistant",
+        "content": "Could you please select a doctor first? Here are the available doctors:\n\n1. **Dr. Smith** (General Practice)\n2. **Dr. Johnson** (Cardiology)\n3. **Dr. Lee** (Pediatrics)\n\nWhich doctor would you like to book an appointment with?"
+      },
+      {
+        "role": "user",
+        "content": "Dr. Smith"
+      },
+      {
+        "role": "assistant",
+        "content": "Here are the available dates for Dr. Smith:\n\n- Wednesday, 01 Apr 2026\n- Thursday, 02 Apr 2026\n- Friday, 03 Apr 2026\n- Saturday, 04 Apr 2026\n- Monday, 06 Apr 2026\n- Tuesday, 07 Apr 2026\n- Wednesday, 08 Apr 2026\n\nWhich date would you like to book your appointment?"
+      },
+      {
+        "role": "user",
+        "content": "Wednesday, 01 Apr 2026"
+      },
+      {
+        "role": "assistant",
+        "content": "The only available slot for Dr. Smith on Wednesday, April 1, 2026, is at **08:00 PM**. Would you like to book this appointment?"
+      },
+      {
+        "role": "user",
+        "content": "yes"
+      },
+      {
+        "role": "assistant",
+        "content": "Could you please provide your phone number to confirm the appointment with Dr. Smith on Wednesday, April 1, 2026, at 08:00 PM?"
+      },
+      {
+        "role": "user",
+        "content": "+91 8808899099"
+      },
+      {
+        "role": "assistant",
+        "content": "It looks like you already have an active appointment with Dr. Lee on Thursday, April 2, 2026, at 09:00 AM. Would you like to cancel or reschedule that appointment before booking with Dr. Smith?"
+      },
+      {
+        "role": "user",
+        "content": "yes cancel all appointment !"
+      },
+      {
+        "role": "assistant",
+        "content": "Your appointment with Dr. Lee has been successfully canceled. Now, would you like to proceed with booking an appointment with Dr. Smith for Wednesday, April 1, 2026, at 08:00 PM?"
+      },
+      {
+        "role": "user",
+        "content": "cancel my appointment"
+      },
+      {
+        "role": "assistant",
+        "content": "It seems that you currently have no upcoming appointments to cancel. If you need assistance with anything else or want to book a new appointment, just let me know!"
+      },
+      {
+        "role": "user",
+        "content": "i think i have already have booking please check APT-EC5745E0"
+      },
+      {
+        "role": "assistant",
+        "content": "It appears that there are no upcoming appointments associated with your phone number. If you believe there is a mistake or if you need to book a new appointment, please let me know how I can assist you!"
+      },
+      {
+        "role": "user",
+        "content": "does i have any booking for today?"
+      },
+      {
+        "role": "assistant",
+        "content": "You don't have any upcoming appointments for today. If you'd like to book a new appointment or need assistance with anything else, just let me know!"
+      },
+      {
+        "role": "user",
+        "content": "yes"
+      },
+      {
+        "role": "assistant",
+        "content": "What would you like to do next? Would you like to book a new appointment, or is there something else I can assist you with?"
+      },
+      {
+        "role": "user",
+        "content": "book new appointmen t"
+      },
+      {
+        "role": "assistant",
+        "content": "Could you please let me know which doctor you would like to book an appointment with? Here are the available doctors:\n\n1. **Dr. Smith** (General Practice)\n2. **Dr. Johnson** (Cardiology)\n3. **Dr. Lee** (Pediatrics)\n\nWhich one would you like to choose?"
+      },
+      {
+        "role": "user",
+        "content": "Dr. Smith"
+      },
+      {
+        "role": "assistant",
+        "content": "The available dates for booking with Dr. Smith are:\n\n- Wednesday, 01 Apr 2026\n- Thursday, 02 Apr 2026\n- Friday, 03 Apr 2026\n- Saturday, 04 Apr 2026\n- Monday, 06 Apr 2026\n- Tuesday, 07 Apr 2026\n- Wednesday, 08 Apr 2026\n\nWhich date would you like to choose for your appointment?"
+      },
+      {
+        "role": "user",
+        "content": "Wednesday, 01 Apr 2026"
+      },
+      {
+        "role": "assistant",
+        "content": "The only available slot with Dr. Smith on Wednesday, April 1, 2026, is at **08:00 PM**. Would you like to book this appointment?"
+      },
+      {
+        "role": "user",
+        "content": "yes"
+      },
+      {
+        "role": "assistant",
+        "content": "Please confirm your phone number for booking the appointment with Dr. Smith on Wednesday, April 1, 2026, at 08:00 PM."
+      },
+      {
+        "role": "user",
+        "content": "+91 8808899099"
+      },
+      {
+        "role": "assistant",
+        "content": "It looks like the 08:00 PM slot on Wednesday, April 1, 2026, is fully booked. \n\nWould you like to choose a different date or time from the available options for Dr. Smith? Here they are again:\n\n- Thursday, 02 Apr 2026\n- Friday, 03 Apr 2026\n- Saturday, 04 Apr 2026\n- Monday, 06 Apr 2026\n- Tuesday, 07 Apr 2026\n- Wednesday, 08 Apr 2026\n\nLet me know which date you'd like!"
+      }
+    ],
+    "user_data": {
+      "phone": "+91 8808899099"
+    },
+    "created_at": "2026-04-01T19:36:38.696848",
+    "last_interaction": "2026-04-01T19:43:23.297898",
+    "context": {
+      "booking_in_progress": true,
+      "last_doctor_id": "doc_1",
+      "last_doctor_name": "Dr. Smith",
+      "last_requested_date": "Wednesday, 01 Apr 2026"
+    }
+  },
+  "+91 0022022002": {
+    "conversation": [
+      {
+        "role": "user",
+        "content": "hey there i want to book an appointment!"
+      },
+      {
+        "role": "assistant",
+        "content": "Please select a doctor first, then I will show available dates and slots."
+      },
+      {
+        "role": "user",
+        "content": "doc_1"
+      },
+      {
+        "role": "assistant",
+        "content": "Great! Here are the upcoming available dates for your appointment with Dr. Doc_1:\n\n- Wednesday, 01 Apr 2026\n- Thursday, 02 Apr 2026\n- Friday, 03 Apr 2026\n- Saturday, 04 Apr 2026\n- Monday, 06 Apr 2026\n- Tuesday, 07 Apr 2026\n- Wednesday, 08 Apr 2026\n\nWhich date would you like to choose?"
+      },
+      {
+        "role": "user",
+        "content": "Wednesday, 01 Apr 2026"
+      },
+      {
+        "role": "user",
+        "content": "Wednesday, 01 Apr 2026"
+      },
+      {
+        "role": "assistant",
+        "content": "On Wednesday, 01 Apr 2026, the only available slot with Dr. Doc_1 is at **08:00 PM**. Would you like to book this appointment? If so, please provide your phone number for confirmation."
+      },
+      {
+        "role": "user",
+        "content": "yes!"
+      },
+      {
+        "role": "assistant",
+        "content": "On Wednesday, 01 Apr 2026, the only available slot with Dr. Doc_1 is at **08:00 PM**. Would you like to book this appointment? If so, please provide your phone number."
+      },
+      {
+        "role": "assistant",
+        "content": "Could you please provide your phone number so I can complete the booking?"
+      },
+      {
+        "role": "user",
+        "content": "+91 0022022002"
+      },
+      {
+        "role": "assistant",
+        "content": "Your appointment with Dr. Doc_1 has been confirmed! \n\n**Appointment Details:**\n- **Date:** Wednesday, 01 Apr 2026\n- **Time:** 08:00 PM\n- **Appointment ID:** APT-8C6AF3EA\n\nIf you need any more help or have questions, feel free to ask!"
+      },
+      {
+        "role": "user",
+        "content": "can you reschedule it"
+      },
+      {
+        "role": "assistant",
+        "content": "Please provide the new date and time you would like to reschedule your appointment to, so I can assist you with that!"
+      },
+      {
+        "role": "user",
+        "content": "today at 09:00 pm"
+      },
+      {
+        "role": "assistant",
+        "content": "The clinic is currently open until 08:00 PM, so I can't schedule your appointment for today at 09:00 PM. \n\nWould you like to choose another time today before 08:00 PM, or would you prefer to reschedule for a different date?"
+      },
+      {
+        "role": "user",
+        "content": "yes for tommorow"
+      },
+      {
+        "role": "assistant",
+        "content": "Today's slots are fully booked. Let me show you available dates.\nPlease select one of these available dates for Dr. Smith:\n- Thursday, 02 Apr 2026\n- Friday, 03 Apr 2026\n- Saturday, 04 Apr 2026\n- Monday, 06 Apr 2026\n- Tuesday, 07 Apr 2026\n- Wednesday, 08 Apr 2026\n- Thursday, 09 Apr 2026\n\nWhich date would you like to book your appointment?"
+      },
+      {
+        "role": "user",
+        "content": "Thursday, 02 Apr 2026"
+      },
+      {
+        "role": "assistant",
+        "content": "Available slots for Dr. Smith on Thursday, 02 Apr 2026:\n- **09:00 AM**\n- **09:30 AM**\n- **10:00 AM**\n- **10:30 AM**\n- **11:00 AM**\n- **11:30 AM**\n- **12:00 PM**\n- **12:30 PM**\n- **01:00 PM**\n- **02:30 PM**\n- **03:00 PM**\n- **03:30 PM**\n- **04:00 PM**\n- **04:30 PM**\n- **05:00 PM**\n- **05:30 PM**\n- **06:00 PM**\n- **06:30 PM**\n- **07:00 PM**\n- **07:30 PM**\n- **08:00 PM**\n\nWhat time would you like to book your appointment?"
+      },
+      {
+        "role": "user",
+        "content": "09:30 AM"
+      },
+      {
+        "role": "assistant",
+        "content": "Please provide your phone number to confirm the rescheduling of your appointment to Thursday, 02 Apr 2026, at 09:30 AM with Dr. Doc_1."
+      },
+      {
+        "role": "user",
+        "content": "+91 0022022002"
+      },
+      {
+        "role": "assistant",
+        "content": "Your appointment has been successfully rescheduled! \n\n**New Appointment Details:**\n- **Date:** Thursday, 02 Apr 2026\n- **Time:** 09:30 AM\n- **Doctor:** Dr. Doc_1\n\nIf you need any more assistance or have questions, feel free to ask!"
+      },
+      {
+        "role": "user",
+        "content": "can you reschedule it with lee for tommorow"
+      },
+      {
+        "role": "assistant",
+        "content": "Available slots for Dr. Lee on Thursday, 02 Apr 2026:\n- **09:00 AM**\n- **09:30 AM**\n- **10:00 AM**\n\nWhat time would you like to book your appointment?"
+      },
+      {
+        "role": "user",
+        "content": "09:30 AM"
+      },
+      {
+        "role": "assistant",
+        "content": "Please confirm your phone number again to complete the rescheduling to Dr. Lee on Thursday, 02 Apr 2026, at 09:30 AM."
+      },
+      {
+        "role": "user",
+        "content": "+91 0022022002"
+      },
+      {
+        "role": "assistant",
+        "content": "Available slots for Dr. Lee on Thursday, 02 Apr 2026:\n- **09:00 AM**\n- **09:30 AM**\n- **10:00 AM**\n\nWhat time would you like to book your appointment?"
+      },
+      {
+        "role": "user",
+        "content": "09:00 AM"
+      },
+      {
+        "role": "assistant",
+        "content": "It seems there was an issue identifying Dr. Lee. Would you like to reschedule your appointment with Dr. Smith or Dr. Johnson instead? Please let me know!"
+      },
+      {
+        "role": "user",
+        "content": "can you reschedule it with lee for tomorrow"
+      },
+      {
+        "role": "assistant",
+        "content": "Now choose the doctor for the new appointment:"
+      },
+      {
+        "role": "user",
+        "content": "09:00 AM"
+      },
+      {
+        "role": "assistant",
+        "content": "Please choose one of the doctors below."
+      },
+      {
+        "role": "user",
+        "content": "can you reschedule it with lee for tomorrow"
+      },
+      {
+        "role": "assistant",
+        "content": "Please choose one of the doctors below."
+      },
+      {
+        "role": "user",
+        "content": "09:00 AM"
+      },
+      {
+        "role": "assistant",
+        "content": "Please choose one of the doctors below."
+      },
+      {
+        "role": "user",
+        "content": "can you reschedule it with lee for tomorrow"
+      },
+      {
+        "role": "assistant",
+        "content": "Please choose one of the doctors below."
+      },
+      {
+        "role": "user",
+        "content": "can you reschedule it with lee for tomorrow"
+      },
+      {
+        "role": "assistant",
+        "content": "Selected Dr. Lee. Now choose a new date."
+      },
+      {
+        "role": "user",
+        "content": "09:00 AM"
+      },
+      {
+        "role": "assistant",
+        "content": "Please choose one of the dates below."
+      },
+      {
+        "role": "user",
+        "content": "can you reschedule it with lee for tomorrow"
+      },
+      {
+        "role": "assistant",
+        "content": "Please choose one of the dates below."
+      },
+      {
+        "role": "user",
+        "content": "09:00 AM"
+      },
+      {
+        "role": "assistant",
+        "content": "Please choose one of the dates below."
+      },
+      {
+        "role": "user",
+        "content": "can you reschedule it with lee for tomorrow"
+      },
+      {
+        "role": "assistant",
+        "content": "Please choose one of the dates below."
+      },
+      {
+        "role": "user",
+        "content": "stop"
+      },
+      {
+        "role": "assistant",
+        "content": "Reschedule flow stopped."
+      },
+      {
+        "role": "user",
+        "content": "can you reschedule it with lee for tomorrow"
+      },
+      {
+        "role": "assistant",
+        "content": "Available timings for Dr. Lee on Thursday, 02 Apr 2026:\n1. 09:00 AM\n2. 09:30 AM\n3. 10:00 AM\n\nSelect a new time below:"
+      },
+      {
+        "role": "user",
+        "content": "stop"
+      },
+      {
+        "role": "assistant",
+        "content": "Reschedule flow stopped."
+      },
+      {
+        "role": "user",
+        "content": "can you reschedule it with lee for tomorrow"
+      },
+      {
+        "role": "assistant",
+        "content": "Available timings for Dr. Lee on Thursday, 02 Apr 2026:\n1. 09:00 AM\n2. 09:30 AM\n3. 10:00 AM\n\nSelect a new time below:"
+      },
+      {
+        "role": "user",
+        "content": "can you reschedule it with lee for tomorrow"
+      },
+      {
+        "role": "assistant",
+        "content": "Please choose a valid available time from the options below."
+      },
+      {
+        "role": "user",
+        "content": "09:00 AM"
+      },
+      {
+        "role": "assistant",
+        "content": "\u2705 Appointment rescheduled to Dr. Lee on Thursday, 02 Apr 2026 at 09:00 AM"
+      }
+    ],
+    "user_data": {
+      "phone": "+91 0022022002"
+    },
+    "created_at": "2026-04-01T19:44:28.244527",
+    "last_interaction": "2026-04-01T19:58:19.575799",
+    "context": {
+      "booking_in_progress": true,
+      "last_doctor_id": "doc_1",
+      "last_doctor_name": "Dr. Smith",
+      "last_requested_date": "Thursday, 02 Apr 2026"
+    },
+    "reschedule_flow": {
+      "active": false
+    }
+  },
+  "+91 8808808888": {
+    "conversation": [
+      {
+        "role": "user",
+        "content": "book appointment"
+      },
+      {
+        "role": "assistant",
+        "content": "Please select a doctor first, then I will show available dates and slots."
+      },
+      {
+        "role": "user",
+        "content": "Dr. Smith"
+      },
+      {
+        "role": "assistant",
+        "content": "Available slots for Dr. Smith on Wednesday, 01 Apr 2026:\n- **08:00 PM**\n\nWhat time would you like to book your appointment?"
+      },
+      {
+        "role": "user",
+        "content": "book appointment"
+      },
+      {
+        "role": "assistant",
+        "content": "I'll need your phone number to proceed with booking the appointment with Dr. Smith at 08:00 PM on Wednesday, 01 Apr 2026."
+      },
+      {
+        "role": "user",
+        "content": "Dr. Smith"
+      },
+      {
+        "role": "assistant",
+        "content": "I already have Dr. Smith selected. Could you please provide your phone number so I can book the appointment for you?"
+      },
+      {
+        "role": "user",
+        "content": "Wednesday, 03 Apr 2026"
+      },
+      {
+        "role": "assistant",
+        "content": "Available slots for Dr. Smith on Friday, 03 Apr 2026:\n- **09:00 AM**\n- **09:30 AM**\n- **10:00 AM**\n- **10:30 AM**\n- **11:00 AM**\n- **11:30 AM**\n- **12:00 PM**\n- **12:30 PM**\n- **01:00 PM**\n- **02:30 PM**\n- **03:00 PM**\n- **03:30 PM**\n- **04:00 PM**\n- **04:30 PM**\n- **05:00 PM**\n- **05:30 PM**\n- **06:00 PM**\n- **06:30 PM**\n- **07:00 PM**\n- **07:30 PM**\n- **08:00 PM**\n\nWhat time would you like to book your appointment?"
+      },
+      {
+        "role": "user",
+        "content": "10:00 AM"
+      },
+      {
+        "role": "assistant",
+        "content": "Please provide your phone number to book your appointment with Dr. Smith on Friday, 03 Apr 2026, at 10:00 AM."
+      },
+      {
+        "role": "user",
+        "content": "can you reschedule it with lee for tomorrow"
+      },
+      {
+        "role": "assistant",
+        "content": "You have no active appointments to reschedule."
+      }
+    ],
+    "user_data": {
+      "phone": "+91 8808808888"
+    },
+    "created_at": "2026-04-01T19:51:09.010864",
+    "last_interaction": "2026-04-01T19:52:08.283708",
+    "context": {
+      "booking_in_progress": true,
+      "last_doctor_id": "doc_1",
+      "last_doctor_name": "Dr. Smith",
+      "last_requested_date": "Friday, 03 Apr 2026"
+    },
+    "reschedule_flow": {
+      "active": false
+    },
+    "cancel_flow": {
+      "active": false
+    }
+  }
+}

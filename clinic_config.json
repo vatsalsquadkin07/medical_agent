@@ -1,0 +1,83 @@
+{
+  "clinic_profile": {
+    "name": "Squad Clinic",
+    "address": "123 Health Street, Nairobi",
+    "hours": "Mon-Sat, 8:00 AM - 8:00 PM",
+    "emergency": "+254 700 000 000",
+    "phone": "+254 711 222 333",
+    "email": "care@squadclinic.local"
+  },
+  "clinic_services": [
+    "General Consultation",
+    "Cardiology Consultation",
+    "Pediatrics Consultation",
+    "Follow-up Review"
+  ],
+  "clinic_policies": {
+    "appointment_duration": "30 minutes",
+    "booking_window": "next 7 days",
+    "booking_window_days": 7,
+    "closed_day": "Sunday",
+    "cancellation": "Allow cancellation/reschedule before slot time.",
+    "triage_notice": "This assistant provides guidance, not a diagnosis."
+  },
+  "clinic_working_hours": {
+    "start": "08:00 AM",
+    "end": "08:00 PM"
+  },
+  "appointment_duration_minutes": 30,
+  "clinic_doctors": [
+    {
+      "id": "doc_1",
+      "name": "Dr. Smith",
+      "specialty": "General Practice",
+      "capacity_per_slot": 1,
+      "daily_capacity": 15,
+      "working_hours": {
+        "start": "09:00 AM",
+        "end": "08:00 PM"
+      },
+      "unavailable_slots": [
+        "01:30 PM",
+        "02:00 PM"
+      ],
+      "booked_slots": 0,
+      "left_capacity": 15,
+      "on_leave": false
+    },
+    {
+      "id": "doc_2",
+      "name": "Dr. Johnson",
+      "specialty": "Cardiology",
+      "capacity_per_slot": 1,
+      "daily_capacity": 12,
+      "working_hours": {
+        "start": "10:00 AM",
+        "end": "04:00 PM"
+      },
+      "unavailable_slots": [
+        "02:00 PM",
+        "02:30 PM",
+        "03:00 PM"
+      ],
+      "booked_slots": 0,
+      "left_capacity": 12,
+      "on_leave": false
+    },
+    {
+      "id": "doc_3",
+      "name": "Dr. Lee",
+      "specialty": "Pediatrics",
+      "capacity_per_slot": 1,
+      "daily_capacity": 2,
+      "working_hours": {
+        "start": "09:00 AM",
+        "end": "10:00 AM"
+      },
+      "unavailable_slots": [],
+      "booked_slots": 0,
+      "left_capacity": 2,
+      "on_leave": false
+    }
+  ]
+}

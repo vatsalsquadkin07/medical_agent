@@ -1,0 +1,14 @@
+{
+  "appointments": {
+    "APT-8C6AF3EA": {
+      "id": "APT-8C6AF3EA",
+      "doctor_id": "doc_3",
+      "doctor_name": "Dr. Lee",
+      "date": "Thursday, 02 Apr 2026",
+      "time": "09:00 AM",
+      "phone": "+91 0022022002",
+      "status": "confirmed",
+      "created_at": "2026-04-01T19:45:04.626469"
+    }
+  }
+}
